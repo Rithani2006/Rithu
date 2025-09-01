@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leadership & Peer Guidance Portfolio</title>
+  <style>
+    /* General Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: #f4f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #0072ff, #00c6ff);
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: #fff;
+      padding: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background: #0072ff;
+    }
+
+    section {
+      padding: 3rem 10%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #0072ff;
+      font-size: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 2rem;
+      margin: 1rem 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 1rem;
+    }
+
+    .skill {
+      background: #0072ff;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    footer a {
+      color: #00c6ff;
+      text-decoration: none;
+    }
+
+    /* Button */
+    .btn {
+      display: inline-block;
+      margin-top: 1rem;
+      padding: 0.7rem 1.5rem;
+      background: #0072ff;
+      color: white;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #0056cc;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Leadership & Peer Guidance Journey</h1>
+    <p>Empowering peers, guiding teams, and leading with impact</p>
+  </header>
+
+  <nav>
+    <a href="#leadership">Leadership</a>
+    <a href="#peer">Peer Guidance</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="leadership">
+    <h2>Leadership Experiences</h2>
+    <div class="card">
+      <h3>Class Representative</h3>
+      <p>Acted as a bridge between faculty and students, coordinated events, and resolved academic concerns.</p>
+    </div>
+    <div class="card">
+      <h3>Team Leader - Project XYZ</h3>
+      <p>Led a group of 5 peers to successfully complete a web development project with on-time delivery.</p>
+    </div>
+  </section>
+
+  <section id="peer">
+    <h2>Peer Guidance</h2>
+    <div class="card">
+      <h3>Mentoring Juniors</h3>
+      <p>Guided juniors in understanding coding fundamentals and career opportunities.</p>
+    </div>
+    <div class="card">
+      <h3>Study Group Facilitator</h3>
+      <p>Organized peer learning sessions before exams, helping classmates prepare effectively.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Leadership Skills</h2>
+    <div class="skills">
+      <div class="skill">Team Management</div>
+      <div class="skill">Conflict Resolution</div>
+      <div class="skill">Decision Making</div>
+      <div class="skill">Communication</div>
+      <div class="skill">Mentorship</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>If you’d like to collaborate or seek guidance, feel free to reach out.</p>
+    <a href="mailto:youremail@example.com" class="btn">Email Me</a>
+  </section>
+
+  <footer>
+    <p>© 2025 My Leadership Portfolio | Designed with ❤️ | <a href="#">Back to Top</a></p>
+  </footer>
+
+  <script>
+    // Smooth scroll for nav links
+    document.querySelectorAll('nav a, footer a').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        if(this.getAttribute('href').startsWith('#')){
+          e.preventDefault();
+          document.querySelector(this.getAttribute('href')).scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
